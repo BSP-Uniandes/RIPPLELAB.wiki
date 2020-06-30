@@ -79,4 +79,31 @@ The Filter option enables the Filter Tools
 
 * **Remove Channels Button**: This button displays a list to select the channels to be removed from the filter panel
 
+## Time Frequency analysis
 
+The Time-Frequency option enables the Time-Frequency Tools.
+
+> RIPPLELAB executes the filter analysis only on the displayed segment of the signal. Hence, if the displayed signal is large, the time required to complete the filter analysis will take some time. For each time the displayed segment is computed, the Time-Frequency analysis is computed
+
+![](https://github.com/BSP-Uniandes/RIPPLELAB/blob/master/Documents/Help/figures/11_tfTools.png?raw=true)
+
+* **Channel list**: This control allows you to select the channel to compute the Time-Frequency analysis.
+
+* **LowFreq and HighFreq**: Frequency boundaries for the Time-Frequency analysis. Frequencies must be LowFreq < HighFreq < Nyquist Frequency (Sampling frequency / 2)
+
+* **ResFreq**: This control allows you to select the Frequency resolution. The numeric value corresponds to the number of frequency steps between the low frequency boundary and the high frequency boundary.
+
+* **Aliasing Filter checkbox**: When this option is checked, an antialiasing filter is computed before the Time-Frequency analysis.
+
+* **Compute button**: Computes the Time-Frequency analysis.
+> The Time-Frequency analysis of the selected channel will be visualized in a parallel panel to the original signal.
+
+> A warning message will be displayed indicating that the analysis may take some time.
+
+* **ViewMethod list**: When the Time-Frequency panel is displayed, this option allows you to change the equalization of the Time-Frequency coefficients.
+
+* **Colormap list**: When the Time-Frequency panel is displayed, this option allows you to change the colormap of the visualized Time-Frequency.
+
+* **Scale**: This control requires a numeric value in the interval [0,1] which scales the Time-Frequency coefficients amplitude.
+
+* **Set button**: Clicking in this button applies any changes established in the ViewMethod, Colormap and Scale controls.
