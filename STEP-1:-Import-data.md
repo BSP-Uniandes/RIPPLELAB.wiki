@@ -185,3 +185,21 @@ Electrode montages can be included in RIPPLELAB’s channel list. For this, clic
 * Click on the Save button to save the new montage. This will open the file explorer to save a *rmtg file with the montage configuration.
 
 * Click on the Cancel button to return to the previous window ignoring any selection.
+
+### Load channels
+Selected electrodes can be further processed by displaying the signals for pre-analysis or by processing the HFO detection without previous visualization.
+
+* To display the signals, click on the Display Ch button in the Select Channels window.
+* To save Channel information and load the channels only when HFO analysis is performed, click on the Apply button in the Select Channels window.
+
+> It is important to note that RIPPLELAB is set to load all the selected data into memory to further processing. Hence, with working with large files is recommended to select only specific time segments of the focus channels to analyse.
+
+* To load only a signal segment, click on the Load Segment button to enable the segment controls of the Load Time Box. You can select the start and the end time of the signals to be loaded. Please take in account that start and end time are set in minutes.
+
+* If a segment is selected and you want to load the complete signal, then click on the Load Complete Button to set the start and end times to the first and last sample of the data. The data size which RIPPLELAB is capable to load depends on the free memory of the system.
+
+* If data size is larger than 95% of the free memory available, then RIPPLELAB aborts the load and displays a warning message.
+
+* If data size is larger than 50% of the free memory available, then RIPPLELAB displays a warning message indicating this fact and suggest to reduce the data length. To select a shorter data segment click <Yes> in this Message; if you want to continue, then select <No>
+
+* If you have selected to continue the load, a warning message indicating the data size to load is presented. You can abort the load by selecting <No> if the data is too big for the required process. The time required to load the selected channels varies depending on the characteristics of the EEG format to load, the RAM memory of the computer and the number of channels and samples of the data. This time fluctuates between some milliseconds and some minutes if data is too large.
