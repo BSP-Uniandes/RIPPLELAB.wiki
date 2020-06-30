@@ -107,3 +107,38 @@ The Time-Frequency option enables the Time-Frequency Tools.
 * **Scale**: This control requires a numeric value in the interval [0,1] which scales the Time-Frequency coefficients amplitude.
 
 * **Set button**: Clicking in this button applies any changes established in the ViewMethod, Colormap and Scale controls.
+
+## Cursors measures
+
+The Cursor-Segment Analysis option enables the Cursor and Spectrum Tools.
+
+![](https://github.com/BSP-Uniandes/RIPPLELAB/blob/master/Documents/Help/figures/12_cursorTools.png?raw=true)
+
+* **Channel list**: This control allows you to select the channel to compute cursor measures and power spectrum.
+
+* **Cursor_1 and Cursor_2 buttons**: These buttons enables and disables the cursors 1 and 2.
+
+* **Cursor Measures**: These controls display different measures depending on the cursors position.
+
+     - Cur1_x, Cur_2x, Cur1_y, Cur_2y: Display the cursors positions in the x and y axes.
+
+     - TimeInt: Time interval between cursors in seconds.
+     
+     - AvgVal: Average amplitude value of the signal segment between cursors.
+
+     - MinVal, MaxVal: Minimum and Maximum amplitude values of the signal segment between cursors.P a g e | 15
+
+* Power Spectrum button: Computes the power spectrum of the signal segment between cursors, and it displays the analysis on the PSD Panel.
+
+### Power spectrum
+The PSD panel allows the user to set basic display options of the power spectrum graph.
+
+![](https://github.com/BSP-Uniandes/RIPPLELAB/blob/master/Documents/Help/figures/13_psd.png?raw=true)
+
+* **MinFreq and MaxFreq**: Frequency boundaries for the power spectrum analysis. Frequencies must be MinFreq < MaxFreq < Nyquist Frequency (Sampling frequency / 2).
+
+* **Log10 checkbox**: Visualize Logarithmic or linear Frequency axis.
+
+* **Set Button**: Clicking in this button applies any changes established in the MinFreq, MaxFreq and Log10 controls
+
+* Move the cursors by grabbing the triangles on the cursor bars
