@@ -14,7 +14,7 @@ If data have been selected to be displayed, the RIPPLELAB’s main window allows
 
      - Up/Down Selection
 
-* Zoom and Grid [Fig 2: Zoom and Grid Options Box]:
+* Zoom and Grid [Zoom and Grid Options Box]:
 
 * Horizontal Zoom in
 
@@ -24,7 +24,7 @@ If data have been selected to be displayed, the RIPPLELAB’s main window allows
 
 * Grid On/Off
 
-* Alternation between relative time (reference to the initial time of the recording) and absolute time (real date and time if present) of the displayed segment of data. [Fig 2: Window’s Time Position Box]:
+* Alternation between relative time (reference to the initial time of the recording) and absolute time (real date and time if present) of the displayed segment of data. [Window’s Time Position Box]:
 
 * Fast time navigation through the horizontal slider bar
 
