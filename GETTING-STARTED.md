@@ -2,8 +2,9 @@ RIPPLELAB was developed in MATLB version 7.12 (R2011a), and it has been tested i
 
 ## Installing the software
 RIPPLELAB scripts are found in https://github.com/BSP-Uniandes/RIPPLELAB/
-1.  In the GitHub webpage, please select de [Download ZIP] option
-    <0_install>
+1.  In the GitHub webpage, please select de [Download ZIP] option:
+    ![](https://github.com/BSP-Uniandes/RIPPLELAB/blob/master/Documents/Help/figures/0_install.png?raw=true)
+    
 2. Select a location to unzip the RIPPLELAB files.
 3. If you wish, you can add the RIPPLELAB files to the MATLAB path: [Home> Set Path> Add with subfolders]
 4. Start using RIPPLELAB typing in the command window: `p_RippleLab`
